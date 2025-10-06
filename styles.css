@@ -1,5 +1,5 @@
 body {
-    background: linear-gradient(135deg, #4a90e2, #7bdcb5);
+    background: linear-gradient(135deg, #e24a4a, #dcda7b);
     height: 100vh;
     display: flex;
     justify-content: center;
@@ -47,7 +47,7 @@ body {
     button {
     width: 100%;
     padding: 10px;
-    background-color: #4a90e2;
+    background-color: #e2544a;
     color: white;
     border: none;
     border-radius: 5px;
